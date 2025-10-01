@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account - AURA</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-content">
+            <div class="logo"><a href="index.html">AURA</a></div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="new-arrivals.html">New In</a></li>
+                    <li><a href="clothing.html">Clothing</a></li>
+                    <li><a href="footwear.html">Footwear</a></li>
+                    <li><a href="accessories.html">Accessories</a></li>
+                    <li><a href="#" class="sale">Sale</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <a href="search.html"><img src="https://vectorified.com/images/search-icon-html-26.png" alt="Search"></a>
+                <a href="account.html"><img src="https://tse4.mm.bing.net/th/id/OIP.LXntnP8wgdUukDQ-kz8wIwHaJI?pid=Api&P=0&h=180" alt="User"></a>
+                <a href="cart.html"><img src="https://tse3.mm.bing.net/th/id/OIP.ZoTNwUKPDQXmhWvPsk-7pgAAAA?pid=Api&P=0&h=180" alt="Cart"></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-container account-page">
+        
+        <div id="login-view">
+            <div class="form-container">
+                <h2>Login or Create Account</h2>
+                <p>Join the AURA vibe. Get access to exclusive drops and faster checkout.</p>
+                <form id="login-form">
+                    <input type="email" id="login-email" placeholder="Enter your email" required>
+                    <input type="password" placeholder="Enter your password (demo)" required>
+                    <button type="submit" class="btn-primary">Continue</button>
+                </form>
+            </div>
+        </div>
+
+        <div id="account-details-view" style="display: none;">
+            <div class="account-details-container">
+                <h1 class="welcome-message">Welcome, <span id="user-email-display"></span>!</h1>
+                <div class="account-options">
+                    <a href="#" class="account-option">My Orders</a>
+                    <a href="#" class="account-option">Address Book</a>
+                    <a href="#" class="account-option">Saved Items</a>
+                    <a href="#" class="account-option">Account Settings</a>
+                </div>
+                <button id="logout-button" class="btn-secondary">Logout</button>
+            </div>
+        </div>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

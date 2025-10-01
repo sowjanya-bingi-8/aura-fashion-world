@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - AURA</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+    <div class="header-content">
+        <div class="logo">
+            <a href="index.html">AURA</a>
+        </div>
+        <nav class="checkout-nav">
+            <a href="index.html">← Back to Home</a>
+        </nav>
+    </div>
+</header>
+
+    <main class="page-container checkout-page">
+        <div class="checkout-layout">
+            
+            <div class="customer-details">
+                <h2>Shipping & Payment</h2>
+                
+                <form id="checkout-form">
+                    <div class="form-section">
+                        <h3>Contact Information</h3>
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Shipping Address</h3>
+                        <input type="text" placeholder="Full Name" required>
+                        <input type="text" placeholder="Address (House No, Street)" required>
+                        <div class="form-row">
+                            <input type="text" placeholder="City" required>
+                            <input type="text" placeholder="Pincode" required>
+                        </div>
+                        <input type="tel" placeholder="Mobile Number" required>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Payment Method</h3>
+                        <div class="payment-options">
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="upi" checked>
+                                <img src="https://tse3.mm.bing.net/th/id/OIP.OxvYhm9rOQ5YaPNrn4vhEgHaDt?pid=Api&P=0&h=180" alt="UPI">
+                                <span>UPI</span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="card">
+                                <img src="https://tse1.mm.bing.net/th/id/OIP.gh9vJ7fXh8TESXhkDB0HwwHaHa?pid=Api&P=0&h=180" alt="Card">
+                                <span>Credit / Debit Card</span>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="cod">
+                                <img src="https://png.pngtree.com/png-vector/20210528/ourmid/pngtree-cash-on-delivery-icon-png-image_3381325.jpg" alt="COD">
+                                <span>Cash on Delivery</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-place-order">Place Order</button>
+                </form>
+            </div>
+
+            <aside class="order-summary">
+                <h3>Order Summary</h3>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="summary-subtotal">₹0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span>FREE</span>
+                </div>
+                <div class="summary-total">
+                    <span>Total</span>
+                    <span id="summary-total">₹0</span>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
